@@ -1,0 +1,54 @@
+[project]
+name = "mcp-document-tools"
+version = "0.1.0"
+description = "MCP сервер для работы с документами различных форматов"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "Document Tools Team"},
+]
+keywords = ["mcp", "documents", "pdf", "csv", "xlsx", "json", "docx"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "fastmcp>=0.1.0",
+    "PyPDF2>=3.0.0",
+    "openpyxl>=3.1.0",
+    "python-docx>=1.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "isort>=5.12.0",
+    "mypy>=1.0.0",
+]
+
+# Убираем скрипты для упрощения
+
+[project.urls]
+Homepage = "https://github.com/your-org/mcp-document-tools"
+Repository = "https://github.com/your-org/mcp-document-tools"
+Issues = "https://github.com/your-org/mcp-document-tools/issues"
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true

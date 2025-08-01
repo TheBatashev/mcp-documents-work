@@ -1,0 +1,5 @@
+
+"documents-work": { 
+  "command": "uv",
+  "args": ["run", "path/to/your/local/main.py"]
+}
